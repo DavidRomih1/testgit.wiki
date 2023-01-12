@@ -8,4 +8,4 @@
 
 ### GET STARTED
 
-Sign up today [here]([Hitra Pošta](https://www.posta.si/zasebno)) and become a member of a Hitra Pošta family.
+Sign up today ([Hitra Pošta](https://www.posta.si/zasebno)) and become a member of a Hitra Pošta family.
